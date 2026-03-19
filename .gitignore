@@ -1,0 +1,18 @@
+# 编译产物
+build/
+*.so
+*.o
+*.ninja_deps
+*.ninja_log
+
+# NCU 报告和安装包
+*.ncu-rep
+*.run
+
+# Python 缓存
+__pycache__/
+.ipynb_checkpoints/
+
+# 其他
+.DS_Store
+nsight-compute-linux-2024.1.0.13-33681293.run
